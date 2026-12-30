@@ -1,0 +1,5 @@
+OK   03 цитата дословно есть в docs/coffee.md
+OK   03 prompt просит цитату и источник
+OK   03 transcript: найден нужный файл и раздел
+
+EXAMPLE VERIFICATION: OK
